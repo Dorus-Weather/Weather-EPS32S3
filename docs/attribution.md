@@ -1,7 +1,7 @@
 # Attribution
 
 Icon assets under `assets/icons/` are vendored unmodified from
-[InkyPiZero](https://github.com/DorusvdLinden/InkyPiZero)'s own
+[InkyPiZero](https://github.com/Dorus-Weather/InkyPiZero)'s own
 `assets/icons/` (see that project's `docs/attribution.md` for the full
 per-icon sourcing). Summary:
 

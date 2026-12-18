@@ -19,7 +19,7 @@ actually been built and verified against
 it.
 
 This project is a from-scratch firmware port of
-[InkyPiZero](https://github.com/DorusvdLinden/InkyPiZero), a Raspberry
+[InkyPiZero](https://github.com/Dorus-Weather/InkyPiZero), a Raspberry
 Pi + Python weather display for a Pimoroni Inky Impression panel. Rather than
 extending that repo, the ESP32-S3 version lives here as its own project,
 since it's a different language, toolchain, and hardware target end to end -
